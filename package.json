@@ -1,7 +1,15 @@
 {
   "name": "react-tiny-image-carousel",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "A tiny accessible React image carousel component.",
+  "homepage": "https://github.com/agungdp150/react-tiny-image-carousel#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/agungdp150/react-tiny-image-carousel.git"
+  },
+  "bugs": {
+    "url": "https://github.com/agungdp150/react-tiny-image-carousel/issues"
+  },
   "packageManager": "yarn@4.12.0",
   "type": "module",
   "main": "./dist/react-tiny-image-carousel.cjs",
